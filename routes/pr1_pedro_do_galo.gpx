@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="ChatGPT">
+  <trk>
+    <name>PR1 – Pedro do Galo</name>
+    <trkseg>
+      <trkpt lat="37.1160" lon="-8.6510"/> <!-- Barão de São João -->
+      <trkpt lat="37.1150" lon="-8.6525"/>
+      <trkpt lat="37.1140" lon="-8.6540"/>
+      <trkpt lat="37.1130" lon="-8.6555"/>
+      <trkpt lat="37.1120" lon="-8.6570"/>
+      <trkpt lat="37.1110" lon="-8.6585"/>
+      <trkpt lat="37.1100" lon="-8.6600"/>
+      <trkpt lat="37.1090" lon="-8.6615"/>
+      <trkpt lat="37.1080" lon="-8.6630"/> <!-- Pedro do Galo -->
+      <trkpt lat="37.1160" lon="-8.6510"/> <!-- zurück -->
+    </trkseg>
+  </trk>
+</gpx>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="ChatGPT">
+  <trk>
+    <name>Altstadt Lagos Rundgang</name>
+    <trkseg>
+      <trkpt lat="37.1020" lon="-8.6740"/> <!-- Marina -->
+      <trkpt lat="37.1025" lon="-8.6730"/>
+      <trkpt lat="37.1030" lon="-8.6720"/>
+      <trkpt lat="37.1035" lon="-8.6710"/>
+      <trkpt lat="37.1040" lon="-8.6700"/> <!-- Praça Gil Eanes -->
+      <trkpt lat="37.1035" lon="-8.6710"/>
+      <trkpt lat="37.1030" lon="-8.6720"/>
+      <trkpt lat="37.1025" lon="-8.6730"/>
+      <trkpt lat="37.1020" lon="-8.6740"/> <!-- zurück -->
+    </trkseg>
+  </trk>
+</gpx>
