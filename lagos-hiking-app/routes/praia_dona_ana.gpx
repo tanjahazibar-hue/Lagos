@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="ChatGPT">
+  <trk>
+    <name>Praia Dona Ana → Ponta da Piedade</name>
+    <trkseg>
+      <trkpt lat="37.0912" lon="-8.6772"/>
+      <trkpt lat="37.0905" lon="-8.6760"/>
+      <trkpt lat="37.0898" lon="-8.6750"/>
+      <trkpt lat="37.0890" lon="-8.6740"/>
+      <trkpt lat="37.0880" lon="-8.6730"/>
+      <trkpt lat="37.0870" lon="-8.6720"/>
+      <trkpt lat="37.0860" lon="-8.6710"/>
+      <trkpt lat="37.0858" lon="-8.6700"/>
+    </trkseg>
+  </trk>
+</gpx>

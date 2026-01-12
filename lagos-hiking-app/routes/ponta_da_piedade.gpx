@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="ChatGPT">
+  <trk>
+    <name>Ponta da Piedade Rundweg</name>
+    <trkseg>
+      <trkpt lat="37.0858" lon="-8.6700"/>
+      <trkpt lat="37.0865" lon="-8.6712"/>
+      <trkpt lat="37.0875" lon="-8.6725"/>
+      <trkpt lat="37.0888" lon="-8.6735"/>
+      <trkpt lat="37.0900" lon="-8.6745"/>
+      <trkpt lat="37.0912" lon="-8.6758"/>
+      <trkpt lat="37.0925" lon="-8.6765"/>
+      <trkpt lat="37.0940" lon="-8.6772"/>
+      <trkpt lat="37.0950" lon="-8.6780"/>
+      <trkpt lat="37.0858" lon="-8.6700"/> <!-- zurück zum Start -->
+    </trkseg>
+  </trk>
+</gpx>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="ChatGPT">
+  <trk>
+    <name>Lagos ↔ Praia da Luz</name>
+    <trkseg>
+      <trkpt lat="37.1020" lon="-8.6740"/>
+      <trkpt lat="37.1010" lon="-8.6735"/>
+      <trkpt lat="37.1005" lon="-8.6728"/>
+      <trkpt lat="37.0990" lon="-8.6710"/>
+      <trkpt lat="37.0960" lon="-8.6690"/>
+      <trkpt lat="37.0910" lon="-8.6670"/>
+      <trkpt lat="37.0880" lon="-8.6650"/>
+    </trkseg>
+  </trk>
+</gpx>
